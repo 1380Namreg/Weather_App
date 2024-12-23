@@ -1,20 +1,236 @@
 {
     "cod": "200",
     "message": 0,
-    "cnt": 10,
+    "cnt": 30,
     "list": [
         {
-            "dt": 1734728400,
+            "dt": 1734987600,
             "main": {
-                "temp": 4.56,
-                "feels_like": 1.4,
-                "temp_min": 3.95,
-                "temp_max": 4.56,
-                "pressure": 1011,
-                "sea_level": 1011,
-                "grnd_level": 1000,
-                "humidity": 94,
-                "temp_kf": 0.61
+                "temp": 4.3,
+                "feels_like": 2.68,
+                "temp_min": 3.24,
+                "temp_max": 4.3,
+                "pressure": 1014,
+                "sea_level": 1014,
+                "grnd_level": 1003,
+                "humidity": 81,
+                "temp_kf": 1.06
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 87
+            },
+            "wind": {
+                "speed": 1.88,
+                "deg": 187,
+                "gust": 2.09
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-23 21:00:00"
+        },
+        {
+            "dt": 1734998400,
+            "main": {
+                "temp": 3.32,
+                "feels_like": 3.32,
+                "temp_min": 2.57,
+                "temp_max": 3.32,
+                "pressure": 1015,
+                "sea_level": 1015,
+                "grnd_level": 1004,
+                "humidity": 85,
+                "temp_kf": 0.75
+            },
+            "weather": [
+                {
+                    "id": 803,
+                    "main": "Clouds",
+                    "description": "рвані хмари",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 62
+            },
+            "wind": {
+                "speed": 0.84,
+                "deg": 152,
+                "gust": 0.82
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-24 00:00:00"
+        },
+        {
+            "dt": 1735009200,
+            "main": {
+                "temp": 2.38,
+                "feels_like": 0.78,
+                "temp_min": 2.38,
+                "temp_max": 2.38,
+                "pressure": 1017,
+                "sea_level": 1017,
+                "grnd_level": 1005,
+                "humidity": 88,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 803,
+                    "main": "Clouds",
+                    "description": "рвані хмари",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 70
+            },
+            "wind": {
+                "speed": 1.63,
+                "deg": 92,
+                "gust": 1.6
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-24 03:00:00"
+        },
+        {
+            "dt": 1735020000,
+            "main": {
+                "temp": 2.8,
+                "feels_like": 0.39,
+                "temp_min": 2.8,
+                "temp_max": 2.8,
+                "pressure": 1019,
+                "sea_level": 1019,
+                "grnd_level": 1007,
+                "humidity": 86,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 803,
+                    "main": "Clouds",
+                    "description": "рвані хмари",
+                    "icon": "04d"
+                }
+            ],
+            "clouds": {
+                "all": 83
+            },
+            "wind": {
+                "speed": 2.4,
+                "deg": 97,
+                "gust": 4.14
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-24 06:00:00"
+        },
+        {
+            "dt": 1735030800,
+            "main": {
+                "temp": 5.42,
+                "feels_like": 3.1,
+                "temp_min": 5.42,
+                "temp_max": 5.42,
+                "pressure": 1020,
+                "sea_level": 1020,
+                "grnd_level": 1008,
+                "humidity": 75,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 803,
+                    "main": "Clouds",
+                    "description": "рвані хмари",
+                    "icon": "04d"
+                }
+            ],
+            "clouds": {
+                "all": 80
+            },
+            "wind": {
+                "speed": 2.88,
+                "deg": 99,
+                "gust": 4.95
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-24 09:00:00"
+        },
+        {
+            "dt": 1735041600,
+            "main": {
+                "temp": 6.74,
+                "feels_like": 4.41,
+                "temp_min": 6.74,
+                "temp_max": 6.74,
+                "pressure": 1020,
+                "sea_level": 1020,
+                "grnd_level": 1008,
+                "humidity": 70,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "уривчасті хмари",
+                    "icon": "03d"
+                }
+            ],
+            "clouds": {
+                "all": 47
+            },
+            "wind": {
+                "speed": 3.29,
+                "deg": 81,
+                "gust": 5.69
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-24 12:00:00"
+        },
+        {
+            "dt": 1735052400,
+            "main": {
+                "temp": 4.3,
+                "feels_like": 1.69,
+                "temp_min": 4.3,
+                "temp_max": 4.3,
+                "pressure": 1021,
+                "sea_level": 1021,
+                "grnd_level": 1010,
+                "humidity": 82,
+                "temp_kf": 0
             },
             "weather": [
                 {
@@ -25,32 +241,32 @@
                 }
             ],
             "clouds": {
-                "all": 3
+                "all": 9
             },
             "wind": {
-                "speed": 3.87,
-                "deg": 173,
-                "gust": 10.66
+                "speed": 2.97,
+                "deg": 68,
+                "gust": 7.01
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
                 "pod": "n"
             },
-            "dt_txt": "2024-12-20 21:00:00"
+            "dt_txt": "2024-12-24 15:00:00"
         },
         {
-            "dt": 1734739200,
+            "dt": 1735063200,
             "main": {
-                "temp": 3.9,
-                "feels_like": 0.9,
-                "temp_min": 3.42,
-                "temp_max": 3.9,
-                "pressure": 1012,
-                "sea_level": 1012,
-                "grnd_level": 1000,
-                "humidity": 94,
-                "temp_kf": 0.48
+                "temp": 3.13,
+                "feels_like": -0.04,
+                "temp_min": 3.13,
+                "temp_max": 3.13,
+                "pressure": 1023,
+                "sea_level": 1023,
+                "grnd_level": 1011,
+                "humidity": 87,
+                "temp_kf": 0
             },
             "weather": [
                 {
@@ -61,31 +277,247 @@
                 }
             ],
             "clouds": {
-                "all": 12
+                "all": 18
             },
             "wind": {
-                "speed": 3.39,
-                "deg": 173,
-                "gust": 8.82
+                "speed": 3.4,
+                "deg": 58,
+                "gust": 8.51
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
                 "pod": "n"
             },
-            "dt_txt": "2024-12-21 00:00:00"
+            "dt_txt": "2024-12-24 18:00:00"
         },
         {
-            "dt": 1734750000,
+            "dt": 1735074000,
             "main": {
-                "temp": 4.01,
-                "feels_like": 1.86,
-                "temp_min": 4.01,
-                "temp_max": 4.01,
-                "pressure": 1012,
-                "sea_level": 1012,
-                "grnd_level": 1000,
+                "temp": 2.52,
+                "feels_like": -0.71,
+                "temp_min": 2.52,
+                "temp_max": 2.52,
+                "pressure": 1025,
+                "sea_level": 1025,
+                "grnd_level": 1013,
+                "humidity": 89,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "уривчасті хмари",
+                    "icon": "03n"
+                }
+            ],
+            "clouds": {
+                "all": 34
+            },
+            "wind": {
+                "speed": 3.31,
+                "deg": 53,
+                "gust": 8.45
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-24 21:00:00"
+        },
+        {
+            "dt": 1735084800,
+            "main": {
+                "temp": 1.84,
+                "feels_like": -1.66,
+                "temp_min": 1.84,
+                "temp_max": 1.84,
+                "pressure": 1026,
+                "sea_level": 1026,
+                "grnd_level": 1014,
                 "humidity": 92,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "уривчасті хмари",
+                    "icon": "03n"
+                }
+            ],
+            "clouds": {
+                "all": 31
+            },
+            "wind": {
+                "speed": 3.47,
+                "deg": 52,
+                "gust": 8.73
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-25 00:00:00"
+        },
+        {
+            "dt": 1735095600,
+            "main": {
+                "temp": 1.13,
+                "feels_like": -2.37,
+                "temp_min": 1.13,
+                "temp_max": 1.13,
+                "pressure": 1026,
+                "sea_level": 1026,
+                "grnd_level": 1014,
+                "humidity": 95,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "кілька хмар",
+                    "icon": "02n"
+                }
+            ],
+            "clouds": {
+                "all": 17
+            },
+            "wind": {
+                "speed": 3.28,
+                "deg": 40,
+                "gust": 8.04
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-25 03:00:00"
+        },
+        {
+            "dt": 1735106400,
+            "main": {
+                "temp": 0.78,
+                "feels_like": -3.08,
+                "temp_min": 0.78,
+                "temp_max": 0.78,
+                "pressure": 1028,
+                "sea_level": 1028,
+                "grnd_level": 1016,
+                "humidity": 93,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "кілька хмар",
+                    "icon": "02d"
+                }
+            ],
+            "clouds": {
+                "all": 15
+            },
+            "wind": {
+                "speed": 3.65,
+                "deg": 37,
+                "gust": 9.25
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-25 06:00:00"
+        },
+        {
+            "dt": 1735117200,
+            "main": {
+                "temp": 3.91,
+                "feels_like": -0.03,
+                "temp_min": 3.91,
+                "temp_max": 3.91,
+                "pressure": 1028,
+                "sea_level": 1028,
+                "grnd_level": 1016,
+                "humidity": 76,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "кілька хмар",
+                    "icon": "02d"
+                }
+            ],
+            "clouds": {
+                "all": 17
+            },
+            "wind": {
+                "speed": 5.01,
+                "deg": 45,
+                "gust": 9.29
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-25 09:00:00"
+        },
+        {
+            "dt": 1735128000,
+            "main": {
+                "temp": 5.19,
+                "feels_like": 1.66,
+                "temp_min": 5.19,
+                "temp_max": 5.19,
+                "pressure": 1028,
+                "sea_level": 1028,
+                "grnd_level": 1016,
+                "humidity": 75,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "уривчасті хмари",
+                    "icon": "03d"
+                }
+            ],
+            "clouds": {
+                "all": 50
+            },
+            "wind": {
+                "speed": 4.83,
+                "deg": 39,
+                "gust": 8.96
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-25 12:00:00"
+        },
+        {
+            "dt": 1735138800,
+            "main": {
+                "temp": 3.06,
+                "feels_like": -0.93,
+                "temp_min": 3.06,
+                "temp_max": 3.06,
+                "pressure": 1029,
+                "sea_level": 1029,
+                "grnd_level": 1017,
+                "humidity": 84,
                 "temp_kf": 0
             },
             "weather": [
@@ -97,109 +529,175 @@
                 }
             ],
             "clouds": {
-                "all": 99
+                "all": 96
             },
             "wind": {
-                "speed": 2.35,
-                "deg": 180,
-                "gust": 6.64
+                "speed": 4.69,
+                "deg": 34,
+                "gust": 10.12
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
                 "pod": "n"
             },
-            "dt_txt": "2024-12-21 03:00:00"
+            "dt_txt": "2024-12-25 15:00:00"
         },
         {
-            "dt": 1734760800,
+            "dt": 1735149600,
             "main": {
-                "temp": 4.55,
-                "feels_like": 2.78,
-                "temp_min": 4.55,
-                "temp_max": 4.55,
-                "pressure": 1013,
-                "sea_level": 1013,
-                "grnd_level": 1001,
-                "humidity": 92,
+                "temp": 1.66,
+                "feels_like": -2.81,
+                "temp_min": 1.66,
+                "temp_max": 1.66,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 81,
                 "temp_kf": 0
             },
             "weather": [
                 {
-                    "id": 500,
-                    "main": "Rain",
-                    "description": "легкий дощ",
-                    "icon": "10d"
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 98
+            },
+            "wind": {
+                "speed": 4.95,
+                "deg": 34,
+                "gust": 11.18
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-25 18:00:00"
+        },
+        {
+            "dt": 1735160400,
+            "main": {
+                "temp": 0.77,
+                "feels_like": -4.23,
+                "temp_min": 0.77,
+                "temp_max": 0.77,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 84,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
                 }
             ],
             "clouds": {
                 "all": 100
             },
             "wind": {
-                "speed": 2.06,
-                "deg": 172,
-                "gust": 4.18
+                "speed": 5.52,
+                "deg": 24,
+                "gust": 11.25
             },
             "visibility": 10000,
-            "pop": 0.2,
-            "rain": {
-                "3h": 0.18
-            },
+            "pop": 0,
             "sys": {
-                "pod": "d"
+                "pod": "n"
             },
-            "dt_txt": "2024-12-21 06:00:00"
+            "dt_txt": "2024-12-25 21:00:00"
         },
         {
-            "dt": 1734771600,
+            "dt": 1735171200,
             "main": {
-                "temp": 5.15,
-                "feels_like": 4.12,
-                "temp_min": 5.15,
-                "temp_max": 5.15,
-                "pressure": 1014,
-                "sea_level": 1014,
-                "grnd_level": 1002,
+                "temp": -0.13,
+                "feels_like": -5.37,
+                "temp_min": -0.13,
+                "temp_max": -0.13,
+                "pressure": 1031,
+                "sea_level": 1031,
+                "grnd_level": 1019,
                 "humidity": 90,
                 "temp_kf": 0
             },
             "weather": [
                 {
-                    "id": 500,
-                    "main": "Rain",
-                    "description": "легкий дощ",
-                    "icon": "10d"
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
                 }
             ],
             "clouds": {
                 "all": 100
             },
             "wind": {
-                "speed": 1.5,
-                "deg": 181,
-                "gust": 2.54
+                "speed": 5.52,
+                "deg": 29,
+                "gust": 11.24
             },
             "visibility": 10000,
-            "pop": 1,
-            "rain": {
-                "3h": 0.85
-            },
+            "pop": 0,
             "sys": {
-                "pod": "d"
+                "pod": "n"
             },
-            "dt_txt": "2024-12-21 09:00:00"
+            "dt_txt": "2024-12-26 00:00:00"
         },
         {
-            "dt": 1734782400,
+            "dt": 1735182000,
             "main": {
-                "temp": 6.17,
-                "feels_like": 6.17,
-                "temp_min": 6.17,
-                "temp_max": 6.17,
-                "pressure": 1014,
-                "sea_level": 1014,
-                "grnd_level": 1003,
-                "humidity": 84,
+                "temp": 0.48,
+                "feels_like": -5.19,
+                "temp_min": 0.48,
+                "temp_max": 0.48,
+                "pressure": 1031,
+                "sea_level": 1031,
+                "grnd_level": 1019,
+                "humidity": 79,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 6.76,
+                "deg": 40,
+                "gust": 10.58
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-26 03:00:00"
+        },
+        {
+            "dt": 1735192800,
+            "main": {
+                "temp": 0.94,
+                "feels_like": -4.09,
+                "temp_min": 0.94,
+                "temp_max": 0.94,
+                "pressure": 1032,
+                "sea_level": 1032,
+                "grnd_level": 1020,
+                "humidity": 72,
                 "temp_kf": 0
             },
             "weather": [
@@ -214,28 +712,28 @@
                 "all": 100
             },
             "wind": {
-                "speed": 0.36,
-                "deg": 196,
-                "gust": 0.69
+                "speed": 5.66,
+                "deg": 41,
+                "gust": 9.55
             },
             "visibility": 10000,
-            "pop": 0.85,
+            "pop": 0,
             "sys": {
                 "pod": "d"
             },
-            "dt_txt": "2024-12-21 12:00:00"
+            "dt_txt": "2024-12-26 06:00:00"
         },
         {
-            "dt": 1734793200,
+            "dt": 1735203600,
             "main": {
-                "temp": 5.2,
-                "feels_like": 5.2,
-                "temp_min": 5.2,
-                "temp_max": 5.2,
-                "pressure": 1015,
-                "sea_level": 1015,
-                "grnd_level": 1003,
-                "humidity": 92,
+                "temp": 2.02,
+                "feels_like": -2.83,
+                "temp_min": 2.02,
+                "temp_max": 2.02,
+                "pressure": 1031,
+                "sea_level": 1031,
+                "grnd_level": 1019,
+                "humidity": 67,
                 "temp_kf": 0
             },
             "weather": [
@@ -243,34 +741,70 @@
                     "id": 804,
                     "main": "Clouds",
                     "description": "хмарно",
-                    "icon": "04n"
+                    "icon": "04d"
                 }
             ],
             "clouds": {
                 "all": 100
             },
             "wind": {
-                "speed": 0.94,
-                "deg": 65,
-                "gust": 1.1
+                "speed": 5.88,
+                "deg": 38,
+                "gust": 9.15
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
-                "pod": "n"
+                "pod": "d"
             },
-            "dt_txt": "2024-12-21 15:00:00"
+            "dt_txt": "2024-12-26 09:00:00"
         },
         {
-            "dt": 1734804000,
+            "dt": 1735214400,
             "main": {
-                "temp": 4.82,
-                "feels_like": 4.82,
-                "temp_min": 4.82,
-                "temp_max": 4.82,
-                "pressure": 1015,
-                "sea_level": 1015,
-                "grnd_level": 1003,
+                "temp": 2.37,
+                "feels_like": -2.42,
+                "temp_min": 2.37,
+                "temp_max": 2.37,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 69,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04d"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 5.94,
+                "deg": 39,
+                "gust": 9.7
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-26 12:00:00"
+        },
+        {
+            "dt": 1735225200,
+            "main": {
+                "temp": 0.36,
+                "feels_like": -5.07,
+                "temp_min": 0.36,
+                "temp_max": 0.36,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
                 "humidity": 93,
                 "temp_kf": 0
             },
@@ -286,28 +820,142 @@
                 "all": 100
             },
             "wind": {
-                "speed": 0.88,
-                "deg": 323,
-                "gust": 0.93
+                "speed": 6.15,
+                "deg": 39,
+                "gust": 12.5
+            },
+            "visibility": 3216,
+            "pop": 0,
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-26 15:00:00"
+        },
+        {
+            "dt": 1735236000,
+            "main": {
+                "temp": 0.81,
+                "feels_like": -4.32,
+                "temp_min": 0.81,
+                "temp_max": 0.81,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 97,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 600,
+                    "main": "Snow",
+                    "description": "легкий сніг",
+                    "icon": "13n"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 5.8,
+                "deg": 53,
+                "gust": 12.97
+            },
+            "visibility": 188,
+            "pop": 1,
+            "snow": {
+                "3h": 1.27
+            },
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-26 18:00:00"
+        },
+        {
+            "dt": 1735246800,
+            "main": {
+                "temp": 1.55,
+                "feels_like": -3.52,
+                "temp_min": 1.55,
+                "temp_max": 1.55,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 83,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 600,
+                    "main": "Snow",
+                    "description": "легкий сніг",
+                    "icon": "13n"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 6.08,
+                "deg": 61,
+                "gust": 12.33
+            },
+            "visibility": 10000,
+            "pop": 0.35,
+            "snow": {
+                "3h": 0.22
+            },
+            "sys": {
+                "pod": "n"
+            },
+            "dt_txt": "2024-12-26 21:00:00"
+        },
+        {
+            "dt": 1735257600,
+            "main": {
+                "temp": 0.65,
+                "feels_like": -4.53,
+                "temp_min": 0.65,
+                "temp_max": 0.65,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 85,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04n"
+                }
+            ],
+            "clouds": {
+                "all": 98
+            },
+            "wind": {
+                "speed": 5.81,
+                "deg": 66,
+                "gust": 12.53
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
                 "pod": "n"
             },
-            "dt_txt": "2024-12-21 18:00:00"
+            "dt_txt": "2024-12-27 00:00:00"
         },
         {
-            "dt": 1734814800,
+            "dt": 1735268400,
             "main": {
-                "temp": 4.67,
-                "feels_like": 4.67,
-                "temp_min": 4.67,
-                "temp_max": 4.67,
-                "pressure": 1014,
-                "sea_level": 1014,
-                "grnd_level": 1003,
-                "humidity": 95,
+                "temp": 0.35,
+                "feels_like": -5.04,
+                "temp_min": 0.35,
+                "temp_max": 0.35,
+                "pressure": 1029,
+                "sea_level": 1029,
+                "grnd_level": 1017,
+                "humidity": 83,
                 "temp_kf": 0
             },
             "weather": [
@@ -322,28 +970,28 @@
                 "all": 100
             },
             "wind": {
-                "speed": 1.3,
-                "deg": 24,
-                "gust": 1.24
+                "speed": 6.06,
+                "deg": 62,
+                "gust": 13.14
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
                 "pod": "n"
             },
-            "dt_txt": "2024-12-21 21:00:00"
+            "dt_txt": "2024-12-27 03:00:00"
         },
         {
-            "dt": 1734825600,
+            "dt": 1735279200,
             "main": {
-                "temp": 4.37,
-                "feels_like": 2.99,
-                "temp_min": 4.37,
-                "temp_max": 4.37,
-                "pressure": 1014,
-                "sea_level": 1014,
-                "grnd_level": 1002,
-                "humidity": 96,
+                "temp": 0.01,
+                "feels_like": -5.28,
+                "temp_min": 0.01,
+                "temp_max": 0.01,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 83,
                 "temp_kf": 0
             },
             "weather": [
@@ -351,23 +999,95 @@
                     "id": 804,
                     "main": "Clouds",
                     "description": "хмарно",
-                    "icon": "04n"
+                    "icon": "04d"
                 }
             ],
             "clouds": {
                 "all": 100
             },
             "wind": {
-                "speed": 1.69,
-                "deg": 1,
-                "gust": 1.77
+                "speed": 5.69,
+                "deg": 62,
+                "gust": 12.85
             },
             "visibility": 10000,
             "pop": 0,
             "sys": {
-                "pod": "n"
+                "pod": "d"
             },
-            "dt_txt": "2024-12-22 00:00:00"
+            "dt_txt": "2024-12-27 06:00:00"
+        },
+        {
+            "dt": 1735290000,
+            "main": {
+                "temp": 1.94,
+                "feels_like": -2.77,
+                "temp_min": 1.94,
+                "temp_max": 1.94,
+                "pressure": 1030,
+                "sea_level": 1030,
+                "grnd_level": 1018,
+                "humidity": 71,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04d"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 5.55,
+                "deg": 67,
+                "gust": 12.1
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-27 09:00:00"
+        },
+        {
+            "dt": 1735300800,
+            "main": {
+                "temp": 2.96,
+                "feels_like": -1.58,
+                "temp_min": 2.96,
+                "temp_max": 2.96,
+                "pressure": 1029,
+                "sea_level": 1029,
+                "grnd_level": 1017,
+                "humidity": 65,
+                "temp_kf": 0
+            },
+            "weather": [
+                {
+                    "id": 804,
+                    "main": "Clouds",
+                    "description": "хмарно",
+                    "icon": "04d"
+                }
+            ],
+            "clouds": {
+                "all": 100
+            },
+            "wind": {
+                "speed": 5.74,
+                "deg": 62,
+                "gust": 11.62
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2024-12-27 12:00:00"
         }
     ],
     "city": {
@@ -380,7 +1100,7 @@
         "country": "UA",
         "population": 1032822,
         "timezone": 7200,
-        "sunrise": 1734672519,
-        "sunset": 1734702411
+        "sunrise": 1734931805,
+        "sunset": 1734961700
     }
 }

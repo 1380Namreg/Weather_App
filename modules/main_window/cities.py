@@ -7,6 +7,7 @@ list_cities = ["Дніпро", "Київ", "Рим", "Лондон", "Варша
 
 class City(customtkinter.CTkFrame):
     def __init__(self, master, city_name):
+        # Именное наследоваение - наследование где перед названием метода пишеться имя класса
         customtkinter.CTkFrame.__init__(
             self = self,
             master = master,

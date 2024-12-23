@@ -5,38 +5,41 @@
     },
     "weather": [
         {
-            "id": 804,
-            "main": "Clouds",
-            "description": "хмарно",
-            "icon": "04n"
+            "id": 500,
+            "main": "Rain",
+            "description": "легкий дощ",
+            "icon": "10n"
         }
     ],
     "base": "stations",
     "main": {
-        "temp": 7.05,
-        "feels_like": 4.07,
-        "temp_min": 6.7,
-        "temp_max": 8.1,
-        "pressure": 1023,
-        "humidity": 87,
-        "sea_level": 1023,
-        "grnd_level": 1013
+        "temp": 6.61,
+        "feels_like": 3.77,
+        "temp_min": 5.88,
+        "temp_max": 7.1,
+        "pressure": 1026,
+        "humidity": 80,
+        "sea_level": 1026,
+        "grnd_level": 1016
     },
     "visibility": 10000,
     "wind": {
-        "speed": 4.63,
-        "deg": 230
+        "speed": 4.12,
+        "deg": 290
+    },
+    "rain": {
+        "1h": 0.12
     },
     "clouds": {
-        "all": 100
+        "all": 0
     },
-    "dt": 1734720722,
+    "dt": 1734980712,
     "sys": {
         "type": 2,
         "id": 2012208,
         "country": "FR",
-        "sunrise": 1734680461,
-        "sunset": 1734710140
+        "sunrise": 1734939745,
+        "sunset": 1734969429
     },
     "timezone": 3600,
     "id": 2988507,

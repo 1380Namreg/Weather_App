@@ -16,6 +16,6 @@ class Forecast(ctk.CTkScrollableFrame):
            orientation= 'horizontal'
         )
         self.place(x=375 , y=429)
-        update_weather("Dnipro", "forecast_data.json",  "forecast", 30)
+        update_weather("Dnipro", "forecast_data.json",  "forecast", 10)
     
 forecast = Forecast(master = main_window)
